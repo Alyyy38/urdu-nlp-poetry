@@ -1,0 +1,17 @@
+# Core ML Libraries (using torch instead for smaller footprint)
+torch>=2.0.0
+numpy>=1.24.3
+pandas>=2.0.3
+
+# Dataset & NLP
+datasets>=2.14.0
+huggingface-hub>=0.17.0
+
+# Visualization
+matplotlib>=3.7.2
+seaborn>=0.12.2
+
+# Utilities
+scikit-learn>=1.3.0
+tqdm>=4.66.1
+
